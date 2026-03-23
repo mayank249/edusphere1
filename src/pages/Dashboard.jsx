@@ -10,7 +10,7 @@ import { TIMETABLE, DAYS } from '../data/mockData';
 function getGreeting() {
   const h = new Date().getHours();
   if (h < 12) return 'Good morning';
-  if (h < 17) return 'Good afternoon';
+  if (h < 17) return 'good Afternoon';
   return 'Good evening';
 }
 
